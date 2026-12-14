@@ -201,20 +201,36 @@ Continuously experimenting with new technologies, building applications, and exp
 
 ---
 
+---
+
 <!-- GITHUB ANALYTICS -->
 
-<h2 align="center">◈ GITHUB ANALYTICS</h2>
+<h2 align="center">⚡ GITHUB ANALYTICS</h2>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=siddharthk1257&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthk1257&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" />
-</p>
+<p align="center">   <img src="https://img.shields.io/badge/DEVELOPER-DASHBOARD-020617?style=for-the-badge&logo=github&logoColor=38BDF8" />   <img src="https://img.shields.io/badge/BUILDING-DAILY-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" /> </p>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=siddharthk1257&hide_border=true&background=020617&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" />
-</p>
+<p align="center">   <i>Exploring. Experimenting. Engineering the future.</i> </p>
 
----
+<br/>
+
+<!-- GITHUB STATS -->
+
+<h3 align="center">◈ PERFORMANCE OVERVIEW</h3>
+
+<p align="center">   <a href="https://github.com/siddharthk1257">     <img width="48%" src="https://github-readme-stats.vercel.app/api?username=siddharthk1257&show_icons=true&hide_border=true&bg_color=050B18&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0&ring_color=00E5FF&rank_icon=github&custom_title=GitHub%20Performance" />   </a>   <a href="https://github.com/siddharthk1257">     <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthk1257&layout=compact&langs_count=8&hide_border=true&bg_color=050B18&title_color=00E5FF&text_color=E2E8F0&card_width=400&custom_title=Technology%20Distribution" />   </a> </p>
+
+<br/>
+
+<!-- STREAK STATS -->
+
+<h3 align="center">◈ CODING CONSISTENCY</h3>
+
+<p align="center">   <img width="80%" src="https://streak-stats.demolab.com?user=siddharthk1257&theme=transparent&hide_border=true&background=050B18&ring=00E5FF&fire=FFB020&currStreakLabel=00E5FF&sideLabels=94A3B8&dates=64748B&currStreakNum=FFFFFF&sideNums=E2E8F0" /> </p>
+
+<br/>
+
+--- 
+
 
 <!-- CONTRIBUTION GRAPH -->
 
