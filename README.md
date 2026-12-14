@@ -45,4 +45,3 @@
   <img src="https://www.gitskins.com/api/section/heatmap?username=siddharthk1257&theme=satan" alt="siddharthk1257 contribution activity" />
 </p>
 
-<p align="center"><sub>Siddharth Kumar · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
