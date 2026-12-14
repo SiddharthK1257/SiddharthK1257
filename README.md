@@ -1,41 +1,109 @@
-## Profile
+# 👋 Hey, I'm Siddharth Kumar!
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=siddharthk1257&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293149810%3Fu%3D7593d755636825b24bbacc07f577b2df18e9c42b%26v%3D4" alt="siddharthk1257 hero visual" />
-</p>
+### 🚀 Aspiring Software Developer | Full-Stack Developer | AI Enthusiast
 
-**Siddharth Kumar** · Frontend or full-stack engineer
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Siddharth%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Reality&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Siddharth%20Kumar\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Building%20Ideas%20Into%20Reality\&descAlignY=58\&descSize=18)" width="100%" />
+\</p>
 
-## About
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Building+Real-World+Projects;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Building+Real-World+Projects;Always+Learning+Something+New)!" />
+\</p>
 
-> Hi! I'm a passionate Computer Applications student and aspiring Software Developer. I'm interested in Full-Stack Web Development, Artificial Intelligence, and Cloud Computing. I enjoy building innovative projects, exploring new technologies, and continuously learning to improve my skills. Always excited to turn ideas into real-world solutions! 🚀
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=siddharthk1257&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=siddharthk1257\&label=Profile%20Views\&color=0e75b6\&style=flat)" />
+\</p>
 
-- 📍 Based in **India**
-- 👥 **1** followers · **0** following
+---
 
-*Small, useful work over vague claims.*
+## 💫 About Me
 
-## Stack
+🎓 Computer Applications Student (BCA)
+💻 Passionate about Full-Stack Development and Artificial Intelligence
+🤖 Interested in building AI-powered real-world applications
+☁️ Exploring Cloud Computing and emerging technologies
+🌱 Constantly learning, experimenting, and improving my skills
+🎯 Goal: To become a skilled Software Development Engineer.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) `PLpgSQL` ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `Dockerfile`
+> "Turning ideas into impactful digital experiences, one project at a time."
 
-## Signals
+---
 
-<table>
-<tr><td align="center"><b>16</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>117</b><br/><sub>contributions</sub></td></tr>
-</table>
+## 🛠️ Tech Stack
 
-## Projects
+**Programming Languages**
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=siddharthk1257&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293149810%3Fu%3D7593d755636825b24bbacc07f577b2df18e9c42b%26v%3D4" alt="siddharthk1257 projects visual" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,ts,python](https://skillicons.dev/icons?i=c,cpp,java,js,ts,python)" />
+\</p>
 
-## Contact
+**Frontend Development**
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=siddharthk1257&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293149810%3Fu%3D7593d755636825b24bbacc07f577b2df18e9c42b%26v%3D4" alt="siddharthk1257 social visual" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,react,tailwind,vite)" />
+\</p>
 
-<a href="https://github.com/siddharthk1257">GitHub</a>
-<a href="https://www.linkedin.com/in/siddharth-kumar-a67513385/">Linkedin</a>
+**Backend & Database**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" />
+\</p>
+
+**Cloud & Tools**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=aws,git,github,vscode,docker,postman](https://skillicons.dev/icons?i=aws,git,github,vscode,docker,postman)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+\<p align="center">   \<a href="[https://github.com/siddharthk1257](https://github.com/siddharthk1257)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=siddharthk1257&repo=EduBridge-AI&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=siddharthk1257\&repo=EduBridge-AI\&theme=tokyonight\&hide_border=true)" />   \</a>   \<a href="[https://github.com/siddharthk1257](https://github.com/siddharthk1257)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=siddharthk1257&repo=SkillSphere&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=siddharthk1257\&repo=SkillSphere\&theme=tokyonight\&hide_border=true)" />   \</a> \</p>
+
+### 🎓 EduBridge AI
+
+An AI-powered personalized learning platform featuring intelligent assessments, study roadmaps, academic analysis, and personalized feedback.
+
+### 💼 SkillSphere
+
+An AI-powered freelance marketplace connecting clients and freelancers through intelligent job matching and collaboration.
+
+### 🌍 DisasterGuard AI
+
+An AI-powered disaster management and rescue assistance platform featuring interactive maps, disaster alerts, resource tracking, and emergency reporting.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=siddharthk1257&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=siddharthk1257\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthk1257&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthk1257\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://streak-stats.demolab.com?user=siddharthk1257&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=siddharthk1257\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=siddharthk1257&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=siddharthk1257\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/siddharthk1257](https://github.com/siddharthk1257)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/siddharth-kumar-a67513385/](https://www.linkedin.com/in/siddharth-kumar-a67513385/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; 💙 Thanks for visiting my profile!
+&#x20; \<br/>
+&#x20; \<b>Let's build something amazing together.\</b> 🚀
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%" />
+\</p>
+
